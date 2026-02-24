@@ -1,0 +1,17 @@
+{
+  "name": "siwe-gateway-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIWE auth proxy — gate any localhost service behind wallet authentication",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "express-session": "^1.18.0",
+    "http-proxy-middleware": "^3.0.0",
+    "siwe": "^2.3.2",
+    "ethers": "^6.13.0"
+  }
+}
